@@ -1,0 +1,32 @@
+{
+    "USER": {
+        "GET_SUCCESS":"User retrieved successfully",
+        "NOT_FOUND": "User not found",
+        "ALREADY_EXISTS": "User already exists",
+        "REGISTER_SUCCESS":"User registered successfully"
+    },
+    "AUTH": {
+        "INVALID_CREDENTIALS": "Invalid email or password",
+        "LOGIN_SUCCESS": "User logged in successfully"
+    },
+    "COMMON": {
+        "INTERNAL_SERVER_ERROR": "Internal server error",
+        "INVALID_INPUT": "Invalid input data",
+        "INVALID_ID": "Invalid ID format"
+    },
+    "PRODUCT": {
+        "CREATED_SUCCESS": "Product created successfully",
+        "NOT_FOUND": "Product not found",
+        "UPDATED_SUCCESS": "Product updated successfully",
+        "DELETED_SUCCESS": "Product deleted successfully",
+        "RETRIEVED_SUCCESS": "Products retrieved successfully"
+    },
+    "SHOP": {
+        "CREATED_SUCCESS": "Shop created successfully",
+        "NOT_FOUND": "Shop not found",
+        "UPDATED_SUCCESS": "Shop updated successfully",
+        "DELETED_SUCCESS": "Shop deleted successfully",
+        "RETRIEVED_SUCCESS": "Shops retrieved successfully"
+    }
+}
+
